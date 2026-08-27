@@ -57,6 +57,35 @@ This is not sloppiness — it is the only thing that makes the skill answer its
 primary user. It is also measurable: `skill-creator` ships a description optimiser
 that runs a set of realistic queries and reports the trigger rate.
 
+## Declared exceptions
+
+A rule with no exceptions gets broken quietly. These are broken on purpose, and
+listing them is what keeps the rest of the rule enforceable.
+
+### `ubl-star` stays in Spanish
+
+Its README, and the repository's own documents, remain in Spanish. Not oversight —
+a decision, for two reasons that do not apply to the other repositories:
+
+1. **The subject is jurisdictional.** It reads UBL 2.1 electronic invoices under
+   Colombia's DIAN mandate. The people who need it are working inside a Spanish
+   regulatory vocabulary — *factura electrónica*, *representación gráfica*,
+   *documento legal* — and translating those terms makes the text less precise,
+   not more accessible.
+2. **The audience is not "whoever finds it on GitHub".** Unlike the plugins,
+   which anyone with Claude Code can install, this one is only useful to someone
+   already inside a Spanish-speaking e-invoicing regime. English would widen the
+   door onto a room nobody else is trying to enter.
+
+The test in this document is *"who reads this next, and do they get to choose
+whether to read it?"*. For `ubl-star` the honest answer is: a Spanish-speaking
+practitioner. The rule points at Spanish here, so following the rule is what
+produces the exception.
+
+What still applies: the account's default `SECURITY.md` and `CODE_OF_CONDUCT.md`
+are inherited in English, because a security report can come from anywhere. If
+`ubl-star` ever publishes its own, they may be Spanish.
+
 ## What was rejected
 
 **Translating the existing Spanish material wholesale.** Expensive, and mostly
