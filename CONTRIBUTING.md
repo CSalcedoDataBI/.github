@@ -1,56 +1,63 @@
-# Contribuir
+# Contributing
 
-Guía por defecto para los repositorios públicos de
-[CSalcedoDataBI](https://github.com/CSalcedoDataBI). **Si el repositorio tiene su
-propio `CONTRIBUTING.md`, ese manda** — suele traer los comandos concretos para
-comprobar el cambio, que esta guía no puede saber.
+Default guide for the public repositories under
+[CSalcedoDataBI](https://github.com/CSalcedoDataBI). **If a repository has its own
+`CONTRIBUTING.md`, that one wins** — it usually carries the concrete commands for
+checking a change, which this guide cannot know.
 
-## Antes de escribir código
+## Before writing code
 
-**Abre un issue primero para cualquier cosa que no sea una errata.** No es
-burocracia: sale más barato para los dos discrepar sobre el alcance en tres
-frases que después de que hayas invertido una tarde en algo que no encaja.
+**Open an issue first for anything beyond a typo.** Not bureaucracy: it is
+cheaper for both of us to disagree about scope in three sentences than after you
+have spent an afternoon on something that does not fit.
 
-Arreglos pequeños y evidentes —un enlace roto, un número equivocado, un ejemplo
-que ya no corre— no necesitan issue. Mándalos.
+Small and obvious fixes — a broken link, a wrong number, an example that no
+longer runs — need no issue. Send them.
 
-## Antes de pedir revisión
+## Before asking for review
 
-Casi todos estos repositorios traen comprobaciones que se corren en local: mira
-su README o su carpeta `.github/workflows/` para ver cuáles y cómo. Existen para
-que la revisión trate de si el cambio es **correcto**, y no de si está **roto**.
+Most of these repositories carry checks you can run locally: look at the README or
+at `.github/workflows/` to see which, and how. They exist so that review is about
+whether a change is **right**, rather than whether it is **broken**.
 
-Si están en rojo, no pidas revisión todavía. Y si no entiendes por qué fallan,
-dilo en el PR — es información útil sobre la herramienta, no una falta tuya.
+If they are red, do not ask for review yet. And if you cannot tell why they fail,
+say so in the pull request — that is useful information about the tooling, not a
+failing of yours.
 
-## Lo que suele entrar
+## What tends to get merged
 
-- Un arreglo que viene con el caso que lo demuestra. Un número en el mensaje del
-  commit vale más que un adjetivo.
-- Un cambio que deja el proyecto más pequeño o más claro de como lo encontró.
-- Documentación que elimina una pregunta que alguien hizo de verdad.
+- A fix that arrives with the case that proves it. A number in a commit message
+  is worth more than an adjective.
+- A change that leaves the project smaller or clearer than it found it.
+- Documentation that removes a question somebody actually asked.
 
-## Lo que no
+## What tends not to
 
-- Una refactorización sin cambio de comportamiento y sin una medición detrás.
-- Una dependencia nueva para algo que la librería estándar ya hace.
-- Un cambio que amplía para qué sirve el repositorio.
+- A refactor with no behaviour change and no measurement behind it.
+- A new dependency for something the standard library already does.
+- A change that widens what the repository is for.
 
-Ninguna de esas es un rechazo a ti: son decisiones de alcance, y son más fáciles
-de tomar antes del trabajo que después.
+None of those are a rejection of you — they are scope decisions, and they are
+easier to make before the work than after.
 
 ## Commits
 
-Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`), en inglés. El mensaje
-debe decir **por qué**, porque el diff ya dice qué.
+Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`), in English. The message
+should say **why**, since the diff already says what.
 
-## Licencia
+## Language
 
-Al contribuir aceptas que tu aportación se publique bajo la licencia de ese
-repositorio (casi siempre MIT). Si contribuyes en nombre de una empresa,
-asegúrate de que puedes.
+Code, commits, issues and pull requests are in English, so that anyone who finds
+the repository can take part. **Write to the maintainer in Spanish if you prefer**
+— it is his first language, and it will not count against your contribution.
 
-## Conducta
+## Licence
 
-Aplica el [código de conducta](CODE_OF_CONDUCT.md). Reportes a
+By contributing you agree that your contribution is published under that
+repository's licence (almost always MIT). If you are contributing on behalf of an
+employer, make sure you are allowed to.
+
+## Conduct
+
+The [code of conduct](CODE_OF_CONDUCT.md) applies. Reports to
 **contacto@csalcedodatabi.com**.

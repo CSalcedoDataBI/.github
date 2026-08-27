@@ -1,50 +1,52 @@
-# Código de conducta
+# Code of conduct
 
-Vale para todos los repositorios públicos de
-[CSalcedoDataBI](https://github.com/CSalcedoDataBI), salvo que uno publique el suyo.
+Applies to every public repository under
+[CSalcedoDataBI](https://github.com/CSalcedoDataBI), unless a repository publishes
+its own.
 
-## La versión corta
+## The short version
 
-Trata bien a la gente. Da por hecho que quien te responde está intentando hacer
-algo razonable, y pregunta antes de concluir lo contrario.
+Be decent to people. Assume the person you are replying to is trying to do
+something reasonable, and ask before concluding otherwise.
 
-## Lo que se espera
+## What is expected
 
-- Discutir el trabajo, no a la persona.
-- Tomar el desacuerdo como normal. La mayoría de las discusiones técnicas
-  terminan con información nueva, no con alguien cediendo.
-- Aceptar un "no" a una contribución sin leerlo como un veredicto sobre ti. El
-  alcance lo decide quien mantiene, y casi siempre habla del proyecto, no del
-  parche.
-- Recordar que aquí hay gente en otras zonas horarias, trabajando en un segundo
-  idioma, y regalando su atención.
+- Discuss the work, not the person.
+- Treat disagreement as normal. Most technical arguments end with new
+  information, not with someone conceding.
+- Take a "no" on a contribution without reading it as a verdict on you. Scope is
+  the maintainer's call, and it is almost always about the project rather than
+  the patch.
+- Remember that people here are in other time zones, working in a second
+  language, and giving their attention for free.
 
-## Lo que no
+## What is not
 
-Acoso, ataques personales y comentarios que degraden a alguien por quién es —
-incluidos insultos o atención no deseada por identidad u origen. Publicar
-información privada de otra persona sin su permiso. Reventar una conversación de
-forma sostenida. Insistir una y otra vez después de un "no".
+Harassment, personal attacks, and comments that demean someone for who they are —
+including insults or unwelcome attention based on identity or background.
+Publishing someone's private information without their consent. Sustained
+disruption of a discussion. Pushing past a maintainer's "no" over and over.
 
-## Reportar
+## Reporting
 
-Escribe a **contacto@csalcedodatabi.com**. Los reportes los lee quien mantiene
-estos repositorios y no se comparten sin tu acuerdo, salvo obligación legal.
+Write to **contacto@csalcedodatabi.com** — in English or Spanish, whichever you
+prefer. Reports are read by the person who maintains these repositories and are
+not shared further without your agreement, except where the law requires it.
 
-Cuenta qué pasó y dónde. No hace falta que demuestres nada ni que llegues con una
-conclusión: *"este intercambio me incomodó y quiero que alguien lo mire"* es un
-reporte completo.
+Say what happened and where. You do not need to prove anything or arrive with a
+conclusion: *"this exchange felt off and I would like someone to look at it"* is a
+complete report.
 
-## Qué pasa después
+## What happens next
 
-La respuesta es proporcionada: normalmente una conversación privada, a veces
-editar o retirar un comentario, y en el caso raro de que la conducta continúe, un
-bloqueo. Si el reporte es sobre quien mantiene el proyecto, dilo — se buscará que
-lo revise otra persona donde sea posible, y se dirá abiertamente donde no lo sea.
+The response is proportionate: usually a private word, sometimes an edited or
+removed comment, and in the rare case that the behaviour continues, a block. If
+the report concerns the maintainer, say so — it will be handled by someone else
+where that is possible, and said openly where it is not.
 
 ---
 
-*Esta es una política corta y en lenguaje llano. Muchos proyectos adoptan en su
-lugar el [Contributor Covenant](https://www.contributor-covenant.org/), más largo
-y ampliamente reconocido, que es el que conviene si alguno de estos repositorios
-llega a tener una comunidad de verdad.*
+*This is a short, plain-language policy. Many projects instead adopt the
+[Contributor Covenant](https://www.contributor-covenant.org/), which is longer and
+widely recognised, and is the right move if any of these repositories ever grows a
+real community.*

@@ -1,55 +1,59 @@
-# Política de seguridad
+# Security policy
 
-Esta política vale para todos los repositorios públicos de
-[CSalcedoDataBI](https://github.com/CSalcedoDataBI), salvo que un repositorio
-publique la suya propia.
+This policy applies to every public repository under
+[CSalcedoDataBI](https://github.com/CSalcedoDataBI), unless a repository publishes
+its own.
 
-## Cómo reportar
+## Reporting a vulnerability
 
-**No abras un issue público para un problema de seguridad.** Un issue es visible
-para cualquiera desde el momento en que se crea, incluido el tiempo que pase
-antes de que exista un arreglo.
+**Please do not open a public issue for a security problem.** An issue is visible
+to everyone the moment it is filed, including for however long it takes to have a
+fix.
 
-Dos vías, en este orden:
+Two routes, in this order:
 
-1. **Reporte privado de GitHub** — en el repositorio afectado, pestaña
-   **Security → Report a vulnerability**. Es la vía preferida: queda ligada al
-   repositorio, es privada, y permite publicar después un aviso con crédito.
-2. **Correo** a **contacto@csalcedodatabi.com**, si no tienes cuenta de GitHub o
-   el reporte privado no está disponible en ese repositorio.
+1. **GitHub private reporting** — in the affected repository, go to the
+   **Security** tab and choose *Report a vulnerability*. This is the preferred
+   route: it stays attached to the repository, it is private, and it allows an
+   advisory with credit to be published afterwards.
+2. **Email** to **contacto@csalcedodatabi.com**, if you have no GitHub account or
+   private reporting is unavailable on that repository.
 
-Incluye lo necesario para reproducirlo: la versión, los pasos, y qué esperabas
-que pasara en su lugar. Un reporte imperfecto es mejor que ninguno — si no estás
-seguro de que sea un fallo de seguridad, mándalo igual.
+Include what makes it reproducible: the version, the steps, and what you expected
+to happen instead. An imperfect report beats no report — if you are not sure it
+counts as a security issue, send it anyway.
 
-## Qué esperar
+**Write in Spanish if that is easier for you.** It is the maintainer's first
+language, and a report that is easier to write is a report that actually gets
+sent.
 
-Esto lo mantiene una persona, no una empresa con guardia 24/7. El compromiso
-honesto es modesto en vez de impresionante:
+## What to expect
 
-- **Acuse de recibo en 5 días hábiles.**
-- Una evaluación, y un arreglo o una decisión de no arreglar, en cuanto sea
-  practicable.
-- Crédito en el aviso publicado cuando tu reporte lleve a un arreglo, salvo que
-  prefieras lo contrario.
+This is maintained by one person, not a company with an on-call rota, so the
+honest commitment is a modest one rather than an impressive one:
 
-Si pasa una semana sin respuesta, insiste por la otra vía. No es desinterés: es
-que se perdió.
+- **An acknowledgement within 5 working days.**
+- An assessment, and either a fix or a decision not to fix, as soon as is
+  practical.
+- Credit in the published advisory when your report leads to a fix, unless you
+  would rather not have it.
 
-## Alcance
+If a week passes with no reply, try the other route. It is not disinterest — it
+means the message went missing.
 
-Lo que vive en estos repositorios: el código, los scripts, las plantillas y los
-flujos de trabajo publicados. La mayoría son herramientas de análisis y
-plantillas de visualización que corren en la máquina de quien las instala, así
-que lo más relevante suele ser la ejecución de código no previsto, un secreto
-filtrado en el historial, o una dependencia comprometida.
+## Scope
 
-Los hallazgos en dependencias de terceros pertenecen a su proyecto de origen —
-pero cuéntamelos igual si alguno de estos repositorios queda afectado. Prefiero
-enterarme dos veces que ninguna.
+What lives in these repositories: the code, the scripts, the templates and the
+published workflows. Most are analysis tools and visualisation templates that run
+on the machine of whoever installs them, so what matters most here is usually
+unintended code execution, a secret leaked into history, or a compromised
+dependency.
 
-## Divulgación
+Findings in third-party dependencies belong upstream — but tell us anyway if a
+repository here is affected. Hearing it twice is better than not hearing it.
 
-La preferencia es divulgación coordinada: se arregla, se publica el aviso, y se
-da crédito. Si un problema afecta a personas que ya usan la herramienta, la
-prioridad es que puedan actualizar antes de que el detalle sea público.
+## Disclosure
+
+The preference is coordinated disclosure: fix, publish the advisory, give credit.
+When a problem affects people already using a tool, the priority is that they can
+update before the details are public.
