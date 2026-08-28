@@ -5,6 +5,40 @@ Default guide for the public repositories under
 `CONTRIBUTING.md`, that one wins** — it usually carries the concrete commands for
 checking a change, which this guide cannot know.
 
+## What belongs in the issue tracker
+
+An issue in a public repository is public the moment it exists, and it is one of
+the first things a visitor sees. The tracker is not a private to-do list that
+happens to live on GitHub.
+
+> **If you would not publish it, it is not an issue.**
+
+That covers more than secrets. A launch checklist, a note to publish a post, a
+reminder to tag a release, a task about a different property — none of those tell
+a visitor anything, and together they tell them something wrong: that the
+repository is the by-product of a campaign rather than a thing being built.
+
+Three specific ways it leaks, all of which have happened here:
+
+- **Naming something that is not public.** A tool, a skill, or a repository the
+  reader cannot open. They cannot act on it and cannot find it.
+- **Referencing another repository's issue by bare number.** `#201` resolves to
+  *this* repository, so it points a visitor at the wrong thing or at nothing.
+- **Writing it in a language the repository does not use.** The issue list is read
+  by whoever finds the repository, not only by the person who filed it.
+
+Internal work still needs tracking — it belongs on a private board as a draft
+item, which never touches the repository:
+
+```bash
+gh project item-create <board> --owner <owner> --title "..." --body "..."
+```
+
+And note what closing does not do: **a closed issue stays visible and indexed.**
+Closing tidies the open list; it does not unpublish anything. Something that
+should never have been public has to be deleted, which is irreversible — so the
+cheap moment to make this decision is before filing, not after.
+
 ## Before writing code
 
 **Open an issue first for anything beyond a typo.** Not bureaucracy: it is
