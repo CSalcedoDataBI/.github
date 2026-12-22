@@ -5,6 +5,19 @@ Default guide for the public repositories under
 `CONTRIBUTING.md`, that one wins** — it usually carries the concrete commands for
 checking a change, which this guide cannot know.
 
+## Telling me what you think
+
+You do not need to write code to help. If you used something here, an opinion is
+the most useful thing you can give back. Open an issue in the repository and pick
+one of three short forms:
+
+- **Bug** — something does not work the way it should.
+- **Idea / feature request** — something to add or change, or just what you think.
+- **Question** — how something works, or whether it fits your case.
+
+Each one takes a minute, and **Spanish is welcome too**. If a repository has its
+own forms, use those.
+
 ## What belongs in the issue tracker
 
 An issue in a public repository is public the moment it exists, and it is one of
@@ -81,9 +94,10 @@ should say **why**, since the diff already says what.
 
 ## Language
 
-Code, commits, issues and pull requests are in English, so that anyone who finds
-the repository can take part. **Write to the maintainer in Spanish if you prefer**
-— it is his first language, and it will not count against your contribution.
+Code, commits and pull requests are in English, so that anyone who finds the
+repository can take part. **Issues and messages to the maintainer can be in
+Spanish if you prefer** — it is his first language, and it will not count against
+your contribution. A question in Spanish beats a question never asked.
 
 ## Licence
 

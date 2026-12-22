@@ -1,0 +1,29 @@
+name: Bug
+description: Something does not work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A few lines are enough.
+
+        **Spanish is welcome too** — write in whichever language is easier for you.
+
+        This issue is public: leave out passwords, client data and anything you would not post openly.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: how-to-see-it
+    attributes:
+      label: How can I see it? (optional)
+      description: Steps, the error message or a screenshot. You can drag images into this box.
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment (optional)
+      placeholder: e.g. v1.2.0, Power BI Desktop December 2026, Windows 11
