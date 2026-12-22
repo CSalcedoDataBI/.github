@@ -1,0 +1,22 @@
+name: Idea / feature request
+description: Suggest an improvement, or just tell me what you think.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every idea gets read, even a one-liner. An opinion such as "this helped" or "I got lost here" counts too.
+
+        **Spanish is welcome too** — write in whichever language is easier for you.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or opinion
+      description: What you would add, change or remove.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you do? (optional)
+      description: The problem behind the idea, or how you use this today.

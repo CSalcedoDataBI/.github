@@ -11,7 +11,8 @@ fallback, not the rule.
 |---|---|
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | How people are treated here, and how to report it when they are not |
 | [`SECURITY.md`](SECURITY.md) | How to report a vulnerability **privately**, and what to expect |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | What is needed before opening a pull request |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to give an opinion, and what is needed before opening a pull request |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The three short forms offered on **New issue**: bug, idea, question |
 
 ## Why a repository for this
 
