@@ -37,8 +37,10 @@ Three specific ways it leaks, all of which have happened here:
   reader cannot open. They cannot act on it and cannot find it.
 - **Referencing another repository's issue by bare number.** `#201` resolves to
   *this* repository, so it points a visitor at the wrong thing or at nothing.
-- **Writing it in a language the repository does not use.** The issue list is read
-  by whoever finds the repository, not only by the person who filed it.
+- **Filing the maintainer's own notes in Spanish.** The issue list is read by
+  whoever finds the repository, not only by the person who filed it. Visitors are
+  still welcome to write in Spanish (see [Language](#language)): this is about
+  internal notes, not about people asking or reporting.
 
 Internal work still needs tracking — it belongs on a private board as a draft
 item, which never touches the repository:
